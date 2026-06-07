@@ -1,0 +1,26 @@
+product_id,product_name,category,price,stock
+1,Laptop,Electronics,1190.19,196
+2,Phone,Electronics,928.11,283
+3,Tablet,Electronics,1908.69,378
+4,Headphones,Electronics,1792.27,230
+5,Camera,Electronics,1818.55,292
+6,T-Shirt,Clothing,1305.42,164
+7,Jeans,Clothing,1211.99,256
+8,Jacket,Clothing,305.97,31
+9,Shoes,Clothing,903.79,415
+10,Hat,Clothing,1798.76,175
+11,Rice,Food,1964.86,43
+12,Bread,Food,1011.58,88
+13,Milk,Food,83.09,362
+14,Eggs,Food,878.33,224
+15,Juice,Food,1050.52,312
+16,Football,Sports,321.7,190
+17,Tennis Racket,Sports,1836.28,198
+18,Yoga Mat,Sports,820.49,173
+19,Dumbbells,Sports,1359.4,26
+20,Cycle,Sports,1579.51,331
+21,Python Book,Books,672.63,168
+22,Data Science Book,Books,193.54,347
+23,Novel,Books,776.2,129
+24,Comic,Books,1448.85,336
+25,Textbook,Books,1929.0,308
